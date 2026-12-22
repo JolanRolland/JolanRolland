@@ -45,7 +45,7 @@ J'ai participé au développement d'une **application web interne** et d'une **A
 
 ## IA et agents de développement
 
-J'intègre les outils d'IA à mon workflow de développement, notamment **Codex**. Je sais créer et utiliser des **skills** pour donner aux agents un contexte et des méthodes réutilisables, puis leur confier des tâches ciblées.
+J'intègre les outils d'IA à mon workflow de développement, notamment **Codex** et **Claude Code**. Je sais créer et utiliser des **skills** pour donner aux agents un contexte et des méthodes réutilisables, puis leur confier des tâches ciblées.
 
 Je m'en sers pour explorer un projet, découper un besoin, accélérer l'écriture et le débogage du code, et relire les changements. Je vérifie ensuite les résultats et garde la maîtrise des décisions techniques.
 
@@ -57,7 +57,7 @@ Je m'en sers pour explorer un projet, découper un besoin, accélérer l'écritu
 | **Backend** | Python, Flask, Flask-RESTX, Node.js, API REST, WebSocket |
 | **Bases de données** | PostgreSQL, SQL, SQLite, SQLAlchemy, JDBC |
 | **Développement** | Java, JavaFX, Docker, Git, GitHub, Pytest |
-| **IA et agents** | Codex, skills, agents IA, aide au code et à la revue |
+| **IA et agents** | Codex et Claude Code, skills, agents IA, aide au code et à la revue |
 
 ## GitHub en chiffres
 
